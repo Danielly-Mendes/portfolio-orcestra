@@ -1,0 +1,148 @@
+body {
+  background-color: #003D0D;
+  font-family: 'Poppins', sans-serif;
+  color: #FFFBDC;
+  margin: 0;
+  padding: 0;
+}
+
+header, footer {
+  background-color: #2EB600;
+  color: #FFFBDC;
+  text-align: center;
+  padding: 15px 0;
+}
+
+a {
+  color: #2EB600;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+h1, h2, h3 {
+  color: #FFFBDC;
+  font-family: 'Merriweather', serif;
+}
+
+section {
+  padding: 20px;
+  margin: 20px auto;
+  border-radius: 8px;
+  max-width: 1000px;
+}
+
+#sobre {
+  background-color: #2EB600;
+  text-align: center;
+  color: #FFFBDC;
+}
+
+#sobre p {
+  text-align: justify;
+}
+
+#painel-heroi {
+  background-color: #004d12;
+  color: #FFFBDC;
+  text-align: justify;
+  box-shadow: 0 0 10px rgba(255, 251, 220, 0.3);
+}
+
+#projetos h2 {
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+#projetos, #projetos h3{
+  color:#004d12
+}
+
+
+#contato {
+  background-color: #FFFBDC;
+  color: #003D0D;
+  text-align: justify;
+}
+
+#contato h2 {
+  color: #003D0D;
+}
+
+nav {
+  background-color: #2EB600;
+  padding: 10px 0;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin: 0;
+  padding: 0;
+}
+
+nav a {
+  color: #FFFBDC;
+  font-weight: 500;
+}
+
+header nav ul{
+  list-style: none;
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+}
+
+.botao-primario {
+  background-color: #2EB600;
+  color: #FFFBDC;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.botao-primario:hover {
+  background-color: #28a800;
+}
+
+.lista-projetos {
+  display:flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.card-projeto {
+  flex: 1 1 250px;
+  padding: 12px;
+  border-radius: 6px;
+  border: 1px solid #01571E;
+  background-color: #FFFFFF;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+@media (max-width: 768px) {
+  header nav ul {
+    flex-direction: column;
+  }
+
+  .lista-projetos {
+    flex-direction: column;
+  }
+
+  body {
+    font-size: larger;
+  }
+
+  h2, h3, p {
+    text-align: center;
+  }
+}

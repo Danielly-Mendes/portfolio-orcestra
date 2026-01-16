@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfólio do Herói - Danielly Mendes</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header>
+    <h1>Danielly Mendes</h1>
+    <p>Desenvolvedor em Treinamento</p>
+    <nav>
+      <ul>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#projetos">Projetos</a></li>
+        <li><a href="#contato">Contato</a></li>
+        <li><a href="#painel-heroi">Painel do Herói</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="sobre">
+      <h2>Sobre Mim</h2>
+      <img src="avatar-danielly.png" alt="Foto do herói" width="150" height="150">
+      <p>Olá! Meu nome é Danielly Mendes. Estou começando minha jornada no desenvolvimento web com a Orc'estra.</p>
+    </section>
+
+    <section id="projetos">
+      <h2>Meus Projetos</h2>
+      
+      <div class="lista-projetos">
+        <div class="card-projeto">
+          <h3>Meu Primeiro Site</h3>
+          <p>Página criada no treinamento de HTML</p>
+          <a href="/html/Nivel-1/index.html" class="botao-primario">Ver</a>
+        </div>
+
+        <div class="card-projeto">
+          <h3>Aplicativo de Corrida</h3>
+          <p>Um projeto acadêmico feito em grupo, utilizando Java.</p>
+          <a href="https://github.com/cgbriel28/Trabalho-POO-UNB/tree/main" class="botao-primario">Ver</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="contato">
+      <div class="container-contato">
+        <div class="texto-contato">
+          <h2>Quer trocar uma ideia?</h2>
+          <p>Entre em contato comigo e me conte um pouco sobre seu projeto ou ideia!</p>
+        </div>
+
+        <form action="#" method="POST">
+          <label for="nome">Nome:</label>
+          <input type="text" id="nome" name="nome" required>
+          <br><br>
+          <label for="email">Email:</label>
+          <input type="email" id="email" name="email" required>
+          <br><br>
+          <label for="mensagem">Mensagem:</label><br>
+          <textarea id="mensagem" name="mensagem" rows="4" cols="30"></textarea>
+          <br><br>
+          <button class="botao-primario" type="submit">Enviar</button>
+        </form>
+      </div>
+    </section>
+
+    <section id="painel-heroi">
+      <h2>Painel do Herói</h2>
+      <p>Aqui futuramente você verá sua ficha dinâmica com HTML + CSS + JavaScript.</p>
+
+      <ul>
+        <li>Nome: <span id="hero-nome"></span></li>
+        <li>Classe: <span id="hero-classe"></span></li>
+        <li>Nível: <span id="hero-nivel"></span></li>
+        <li>XP: <span id="hero-xp"></span></li>
+      </ul>
+
+      <!-- <p>XP: <span id="hero-xp">0</span></p> -->
+      <button id="btn-xp">+10 XP</button>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2024 Danielly Mendes. Todos os direitos reservados.</p>
+  </footer>
+
+  <script src="main.js" defer></script>
+</body>
+</html>
