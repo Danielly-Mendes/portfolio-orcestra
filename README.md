@@ -1,2 +1,2 @@
 # portfolio-orcestra
-Portfólio criado com base na capacitação em HTML, CSS e JavaScript da Orc'estra
+Este Portfólio foi criado com base no desafio final da capacitação em HTML, CSS e JavaScript da Orc'estra Gamificação.
